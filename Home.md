@@ -1,6 +1,3 @@
-
-***
-
 ### ***BIENVENIDO A MI REPOSITORIO DE PRÁCTICAS***
 ![](https://github.com/alvarogmunera/LTAW-Practicas/blob/main/P0/giphy.gif)
 ***
@@ -11,7 +8,7 @@
 > 2. [Descripción técnica](https://github.com/alvarogmunera/LTAW-Practicas/wiki#descripción-técnica)
 > 3. [Enlaces](https://github.com/alvarogmunera/LTAW-Practicas/wiki#enlaces)
 > 4. [Licencia](https://github.com/alvarogmunera/LTAW-Practicas/wiki#licencia)
-
+***
 ### CV
 > _Échale un vistazo a mi_  [CV](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P1/)
 ***
