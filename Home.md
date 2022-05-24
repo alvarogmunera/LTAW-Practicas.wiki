@@ -26,6 +26,6 @@
 > [Página Principal (Mi Github)](https://github.com/alvarogmunera)
 ***
 ### Licencia
-![](https://github.com/alvarogmunera/LTAW-Practicas/blob/main/P0/licencia.png)
+> ![](https://github.com/alvarogmunera/LTAW-Practicas/blob/main/P0/licencia.png)
 ***
 
